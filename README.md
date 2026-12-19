@@ -116,9 +116,8 @@ python -m streamlit run streamlit_app.py
 ```
 
 Upload a CSV in the browser, then enter a question such as
-`How many rows are in data.csv?` The app saves the upload as
-`temp/data.csv` on the host. The code executor sees it as `data.csv`
-in its working directory. Use sample data suitable for processing by the
+`How many rows are in data.csv?` The code executor sees the upload
+as `data.csv` in its working directory. Use sample data suitable for processing by the
 configured model.
 
 ---
